@@ -1,0 +1,24 @@
+{
+  "name": "eventure",
+  "version": "1.0.0",
+  "description": "Eventure — Event Booking System with 2FA Verification & Role-Based Management",
+  "scripts": {
+    "server": "npm run dev --prefix Backend",
+    "client": "npm run dev --prefix Frontend",
+    "seed": "npm run seed --prefix Backend",
+    "test": "npm test --prefix Backend",
+    "start": "npm run start --prefix Backend",
+    "build": "npm run build --prefix Frontend"
+  },
+  "keywords": [
+    "mern",
+    "event-booking",
+    "ticket-reservation",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+
