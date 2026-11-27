@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------
+   Eventure design tokens
+   Bold, expansive, edge-to-edge (Apple / Linear / Stripe inspired)
+------------------------------------------------------------------- */
+@layer base {
+  /* Fluid root size: everything (rem-based) scales up on large monitors */
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
+  @media (min-width: 1536px) {
+    html { font-size: 17px; }
+  }
+  @media (min-width: 1800px) {
+    html { font-size: 19px; }
+  }
+  @media (min-width: 2200px) {
+    html { font-size: 21px; }
+  }
+  body {
+    @apply bg-white text-slate-900 min-h-screen flex flex-col font-sans antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply tracking-tight;
+  }
+}
+
+@layer components {
+  /* Wide page container used by every section */
+  .container-page {
+    @apply w-full max-w-7xl mx-auto px-5 sm:px-6 lg:px-8;
+  }
+  /* Vertical rhythm for big sections */
+  .section {
+    @apply py-20 md:py-28;
+  }
+  /* Small uppercase label above headings */
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.2em] text-brand-600;
+  }
+  /* Glassmorphic pill (use on dark backgrounds) */
+  .glass-pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/35 px-5 py-2 text-sm font-semibold text-white backdrop-blur-md;
+  }
+  /* Big white card */
+  .card {
+    @apply rounded-3xl border border-slate-100 bg-white shadow-sm;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #f8fafc; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
